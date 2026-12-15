@@ -1,0 +1,11 @@
+User-agent: *
+# Запрет индексации будущей галереи
+Disallow: /gallery/
+# Запрет индексации панели администратора
+Disallow: /admin/
+
+# Разрешаем индексацию остального сайта
+Allow: /
+
+# Укажите здесь ваш реальный домен вместо example.com
+Sitemap: https://example.com/sitemap.xml
