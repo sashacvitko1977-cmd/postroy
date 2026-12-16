@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Страница не найдена — 404 | PoStroy агентство недвижимости</title>
+<meta name="description" content="Запрашиваемая страница не найдена. Вернитесь на главную или воспользуйтесь навигацией сайта PoStroy." />
+<link rel="stylesheet" href="css/style.css">
+<style>
+.error-page {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  font-family: 'Manrope', sans-serif;
+}
+.error-code {
+  font-size: 120px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0;
+  line-height: 1;
+}
+.error-title {
+  font-size: 28px;
+  color: #34495e;
+  margin: 20px 0 10px;
+}
+.error-text {
+  font-size: 18px;
+  color: #7f8c8d;
+  max-width: 500px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+.error-links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+.error-links a {
+  padding: 12px 24px;
+  background: #2c3e50;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+.error-links a:hover {
+  background: #34495e;
+}
+.error-links a.secondary {
+  background: transparent;
+  color: #2c3e50;
+  border: 2px solid #2c3e50;
+}
+</style>
+</head>
+<body>
+
+<section class="error-page">
+  <p class="error-code">404</p>
+  <h1 class="error-title">Страница не найдена</h1>
+  <p class="error-text">
+    Похоже, вы забрели не туда. Запрашиваемая страница была удалена, 
+    перемещена или никогда не существовала. Но мы поможем найти то, что вы ищете.
+  </p>
+  
+  <div class="error-links">
+    <a href="/">На главную</a>
+    <a href="/services.html" class="secondary">Услуги</a>
+    <a href="/country.html" class="secondary">Загородная недвижимость</a>
+    <a href="/contacts.html" class="secondary">Контакты</a>
+  </div>
+</section>
+
+</body>
+</html>
